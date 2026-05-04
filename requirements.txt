@@ -1,0 +1,15 @@
+# Asosiy Bot Builder va yangi avlod botlari uchun (Asinxron)
+aiogram>=3.4.0
+aiohttp>=3.9.3
+
+# API so'rovlar (Veo, NanoBanana va boshqa neyrotarmoqlar uchun)
+requests>=2.31.0
+
+# Video va Audio yuklab olish moduli (Premium tezlik uchun)
+yt-dlp>=2024.3.10
+
+# Boshqa eski uslubdagi bot shablonlari uchun (telebot)
+pyTelegramBotAPI>=4.15.4
+
+# Kriptografiya va fayllarni shifrlash (Xavfsizlik moduli uchun)
+pycryptodome>=3.20.0
